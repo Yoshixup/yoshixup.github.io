@@ -1,0 +1,31 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(#ffafbd, #ffc3a0);
+    text-align: center;
+}
+
+h1 {
+    color: #b30059;
+}
+
+#game {
+    width: 400px;
+    height: 500px;
+    background-color: rgba(255,255,255,0.7);
+    margin: 20px auto;
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+#player {
+    position: absolute;
+    bottom: 10px;
+    left: 180px;
+    font-size: 40px;
+}
+.heart {
+    position: absolute;
+    font-size: 30px;
+}
